@@ -4,7 +4,7 @@
 var file = File.ReadAllBytes(@"C:\image.png");
 var link = await allegroApi.Query(new UploadImageCommand()
 {
-    Authorization = authorization,
+    Authorization =  [auth_token](https://github.com/PiotrFerenc/Allegro-api-rest-client/wiki/Autoryzacja),
     File = file
 });
 ````
