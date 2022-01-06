@@ -1,4 +1,4 @@
-** Pobieranie metod dostawy ** 
+**Pobieranie metod dostawy** 
 
 https://developer.allegro.pl/documentation/#operation/getListOfDeliveryMethodsUsingGET
 ```C#
